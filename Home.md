@@ -9,5 +9,5 @@ Doomtrain is an editor developed in C# that allows you to modify the Final Fanta
 ## Index
 * [[Usage]]
 * [[Kernel.bin Documentation|Kernel.bin]]
-=======
+
 

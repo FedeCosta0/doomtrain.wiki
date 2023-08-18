@@ -5,7 +5,7 @@ Here you can find all the research done on the kernel.bin.
 * [[Header|Header]]
 * [[Data|Data]]
 * [[Text|Text]]
-</br/>
+
 
 ## Lists
 * [[Magic ID|MagicID]]
