@@ -34,7 +34,8 @@
 | 0x0004        | 2 bytes       | Magic ID                            |
 | 0x0006        | 1 byte        | Unknown                             |
 | 0x0007        | 1 byte        | Attack Type                         |
-| 0x0008        | 2 bytes       | Unknown                             |
+| 0x0008        | 1 byte        | Unknown                             |
+| 0x0009        | 1 byte        | Target Info                         |
 | 0x000A        | 1 byte        | Attack Flags                        |
 | 0x000B        | 1 byte        | Hit Count                           |
 | 0x000C        | 1 byte        | Element                             |
