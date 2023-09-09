@@ -37,7 +37,8 @@
 | 0x0008        | 1 byte        | Unknown  |
 | 0x0009        | 1 byte        | Target Info    |
 | 0x000A        | 1 byte        | Attack Flags    |
-| 0x000B        | 2 bytes       | Unknown  |
+| 0x000B        | 1 byte        | Unknown  |
+| 0x000C        | 1 byte        | Hitcount  |
 | 0x000D        | 1 byte        | [[Element|Elements]] |
 | 0x000E        | 2 bytes       | [[Statuses 0|Statuses 0]] |
 | 0x0010        | 4 bytes       | [[Statuses 1|Statuses 1]] |
